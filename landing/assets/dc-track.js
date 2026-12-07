@@ -1,10 +1,10 @@
 /**
  * District Car Conversion & GA4 Analytics Tracker
- * Plug your Google Analytics 4 Measurement ID below (e.g. 'G-XXXXXXXXXX') once created.
- * Tracks: call_click, whatsapp_click, app_store_click, booking_form_start, booking_form_submit
+ * Active GA4 Measurement ID: G-N4Q5B4MW8X
+ * Tracks: page_view, call_click, whatsapp_click, app_store_click, booking_form_start, booking_form_submit
  */
 (function () {
-  window.DC_GA4_ID = window.DC_GA4_ID || '';
+  window.DC_GA4_ID = window.DC_GA4_ID || 'G-N4Q5B4MW8X';
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
   window.gtag = window.gtag || gtag;

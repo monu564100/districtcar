@@ -1,5 +1,9 @@
 # DistrictCar.in — SEO Changelog
 
+- **2026-12-07 · Live GA4 Tracking Enabled (`G-N4Q5B4MW8X`) (`main`)** ·
+  - Configured owner-supplied GA4 Measurement ID `G-N4Q5B4MW8X` in `landing/assets/dc-track.js` (loaded across all `215` HTML pages) to track `page_view`, `call_click`, `whatsapp_click`, `app_store_click`, `booking_form_start`, and `booking_form_submit`.
+  - Updated `seo/facts-ledger.csv` marking GA4 Measurement ID `[RESOLVED]`.
+
 - **2026-12-07 · Official Tourism Fact Verification, Visible Badge Cleanup & Empty Ad-Slot Removal (`main`)** ·
   - Corrected Hundru Falls step count from false `~350` to verified `~700–750 steps (~745)` with `ranchi.nic.in` / `jharkhand.gov.in` attribution across `blog/hundru-falls-ranchi-waterfall-guide.html`, `tours/hundru-falls.html`, and `geo.md`.
   - Updated Betla National Park guides (`blog/betla-national-park-safari-guide.html`, `tours/betla-national-park.html`) with official `palamautigerreserve.in` link, **Oct 1 – Jun 30** season, Rule A4.7 disclosure (road transit to gate only; local registered Gypsies in core reserve), and removed unverified Gypsy/ticket fee claims.
