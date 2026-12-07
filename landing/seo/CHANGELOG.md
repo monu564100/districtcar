@@ -1,5 +1,12 @@
 # DistrictCar.in — SEO Changelog
 
+- **2026-12-07 · Official Tourism Fact Verification, Visible Badge Cleanup & Empty Ad-Slot Removal (`main`)** ·
+  - Corrected Hundru Falls step count from false `~350` to verified `~700–750 steps (~745)` with `ranchi.nic.in` / `jharkhand.gov.in` attribution across `blog/hundru-falls-ranchi-waterfall-guide.html`, `tours/hundru-falls.html`, and `geo.md`.
+  - Updated Betla National Park guides (`blog/betla-national-park-safari-guide.html`, `tours/betla-national-park.html`) with official `palamautigerreserve.in` link, **Oct 1 – Jun 30** season, Rule A4.7 disclosure (road transit to gate only; local registered Gypsies in core reserve), and removed unverified Gypsy/ticket fee claims.
+  - Updated Amreshwar Dham (`tours/amreshwar-dham-angrabari-khunti.html`), Panchghagh Falls (`blog/panchghagh-falls-khunti-travel-guide.html`, `tours/panchghagh-falls.html`), Lodh Falls (`blog/lodh-falls-mahuadanr-latehar-guide.html`), Latratu Dam (`blog/latratu-dam-karra-khunti-guide.html`), and Kalamati Deer Park (`tours/khunti-deer-park-kalamati-family-tour.html`) with official `khunti.nic.in`, `latehar.nic.in`, and `jharkhand.gov.in` ranges/timings and `Last verified: 07 Dec 2026` stamps.
+  - Removed `20` visible unverified HTML `★ X.X Rating / Reviews` pills across `tours/*.html`, `tours.html`, and `tours/index.html` plus `1` rating pill in `pamphlet-customer-white.html`, and stripped `252` dead empty `monetag-ad-slot` / `monetag-banner-zone` containers (`186` outer `.monetag-ad-slot` + `65` wrapperless `blogs/*.html` boxes + `1` manual removal on Amreshwar Dham).
+  - Updated `seo/facts-ledger.csv` recording the codebase audit finding (`0` GA4 `G-` IDs in repo; 3 diverging rate schedules between `Admin_web/js/app.js`, `landing/index.html` calculator, and `landing/services/khunti-car-booking.html`).
+
 - **2026-12-07 · Phase 0 Technical Foundation + Batch 1 Khunti CTR & Hindi Upgrades (`seo-phase-0` -> `main`)** ·
   - Configured 1-hop 301 redirects in `vercel.json` (`districtcar.in` → `www.districtcar.in`, collapsed duplicate hubs `/blogs.html`, `/services/`, `/tours/`, `/news-local.html`, `/privacy-policy/`, `/delete-account/`, `/customer*`), added `X-Robots-Tag: noindex, nofollow` for `/seo/*` and `/delete-account.html`, and updated `robots.txt` (`Disallow: /seo/`).
   - Fixed all `113` broken internal 404 links and `153+` redirect-hop internal links (`0` remaining on indexable pages).
