@@ -3,15 +3,135 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "districtcar.in"
+        }
+      ],
+      "destination": "https://www.districtcar.in/:path*",
+      "permanent": true
+    },
+    {
       "source": "/customer",
       "destination": "https://play.google.com/store/apps/details?id=com.districtcarcustomerd.app",
       "permanent": false
-    }
-  ],
-  "rewrites": [
+    },
+    {
+      "source": "/customer/",
+      "destination": "https://play.google.com/store/apps/details?id=com.districtcarcustomerd.app",
+      "permanent": false
+    },
+    {
+      "source": "/customer.html",
+      "destination": "https://play.google.com/store/apps/details?id=com.districtcarcustomerd.app",
+      "permanent": false
+    },
+    {
+      "source": "/customer/index.html",
+      "destination": "https://play.google.com/store/apps/details?id=com.districtcarcustomerd.app",
+      "permanent": false
+    },
+    {
+      "source": "/blog",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/index.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs.html",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs",
+      "destination": "/blogs/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/index.html",
+      "destination": "/blogs/",
+      "permanent": true
+    },
     {
       "source": "/services",
-      "destination": "/services.html"
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/services/index.html",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/tours",
+      "destination": "/tours.html",
+      "permanent": true
+    },
+    {
+      "source": "/tours/",
+      "destination": "/tours.html",
+      "permanent": true
+    },
+    {
+      "source": "/tours/index.html",
+      "destination": "/tours.html",
+      "permanent": true
+    },
+    {
+      "source": "/news-local",
+      "destination": "/news-local/",
+      "permanent": true
+    },
+    {
+      "source": "/news-local/index.html",
+      "destination": "/news-local/",
+      "permanent": true
+    },
+    {
+      "source": "/news-local.html",
+      "destination": "/news-local/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy-policy.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy/",
+      "destination": "/privacy-policy.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy/index.html",
+      "destination": "/privacy-policy.html",
+      "permanent": true
+    },
+    {
+      "source": "/delete-account",
+      "destination": "/delete-account.html",
+      "permanent": true
+    },
+    {
+      "source": "/delete-account/",
+      "destination": "/delete-account.html",
+      "permanent": true
+    },
+    {
+      "source": "/delete-account/index.html",
+      "destination": "/delete-account.html",
+      "permanent": true
     }
   ],
   "headers": [
@@ -29,6 +149,24 @@
         {
           "key": "Referrer-Policy",
           "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/seo/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/delete-account.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
         }
       ]
     },

@@ -1,0 +1,13 @@
+# DistrictCar.in — SEO Changelog
+
+- **2026-12-07 · Phase 0 Technical Foundation + Batch 1 Khunti CTR & Hindi Upgrades (`seo-phase-0` -> `main`)** ·
+  - Configured 1-hop 301 redirects in `vercel.json` (`districtcar.in` → `www.districtcar.in`, collapsed duplicate hubs `/blogs.html`, `/services/`, `/tours/`, `/news-local.html`, `/privacy-policy/`, `/delete-account/`, `/customer*`), added `X-Robots-Tag: noindex, nofollow` for `/seo/*` and `/delete-account.html`, and updated `robots.txt` (`Disallow: /seo/`).
+  - Fixed all `113` broken internal 404 links and `153+` redirect-hop internal links (`0` remaining on indexable pages).
+  - Repaired `25` invalid JSON-LD blocks (`19` `<\/script>` tags + `6` unescaped quote bugs on Lupungutu, Palkot, Amadubi, Bero, Itkhori, Paseripat) and removed unverified `AggregateRating` schema across `73` HTML pages (Rule A4.3).
+  - Fixed Lodhma/Karra geo-tag Latehar bug; applied `noindex, follow` to `21` Bucket B crime/politics news URLs, `delete-account*`, and duplicate hubs; rebuilt clean `sitemap.xml` (`184` canonical indexable URLs).
+  - Removed Monetag scripts/slots from `/` homepage, `/services/*.html`, `/tours/*.html`, and commercial Khunti hubs; deployed `/assets/dc-track.js` conversion listener across all `215` pages.
+  - Optimized all indexable `<title>` tags cleanly to `<= 60` chars (`0` over 60, `0` duplicates), deployed `ctr-log.csv` metas & Khunti/Hundru/Dassam/Panchghagh answer boxes + `Sail Rakab Hill` alias, and published 4 new pages (`hi/khunti-cab-booking.html`, `hi/jharkhand-ka-sabse-uncha-jalprapat.html`, `blog/khunti-gumla-simdega-distance-matrix.html`, `blog/latratu-dam-karra-khunti-guide.html`).
+  - Post-edit verification crawl (`crawl-report-after.md`): `0` broken links, `0` invalid JSON-LD, `0` `AggregateRating` violations, `0` duplicate indexable titles/metas, `184/184` sitemap parity.
+  - Created `/landing/seo/` workspace (`MASTER_PROMPT.md`, `url-inventory.csv`, `redirect-map.csv`, `crawl-report-before.md`, `facts-ledger.csv`, `news-triage.csv`, `keyword-map.csv`, `ctr-log.csv`, `khunti-high-intent-seo-playbook.md`, `owner-questions.md`).
+  - Crawled all **211 HTML files** + **2 Vercel routes**; identified missing non-www->www 301s, **7 duplicate hub pairs**, **113 broken internal links**, **19 `/blogs/` pages missing from `sitemap.xml`**, **6 invalid JSON-LD village guides**, **73 unverified `AggregateRating` schemas**, **0 GA4 tags**, **203 titles > 60 chars**, **5-page Panchghagh cannibalisation (`50 vs 52 vs 55 km`)**, **Lodhma geo-meta Latehar bug**, and **21 Bucket B crime/politics news articles**.
+  - Evidence: GSC snapshot dated `2026-12-07` (`24,285` impr, `186` clicks, `0.77%` CTR, `0.43%–0.46%` recent weekly CTR) + direct static crawl of `landing/`.
