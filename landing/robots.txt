@@ -9,20 +9,17 @@ Allow: /llms.txt
 Allow: /llms-full.txt
 Allow: /tours.md
 Allow: /ai-travel-guide.md
-Allow: /news-local/
-Allow: /news-local.html
-Allow: /tours/
-Allow: /tours.html
-Allow: /blogs/
-Allow: /blogs.html
-Allow: /services/
-Allow: /services.html
 Allow: /blog/
-Allow: /customer
+Allow: /blogs/
 Allow: /services/
 Allow: /services.html
+Allow: /tours.html
+Allow: /news-local/
+Allow: /hi/
+Allow: /customer
+Disallow: /seo/
 
-# Explicit AI Agent & Large Language Model Crawlers
+# Explicit AI Agent & Search Crawlers
 User-agent: GPTBot
 Allow: /
 
@@ -53,16 +50,13 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-User-agent: Bytespider
-Allow: /
-
 User-agent: Applebot
 Allow: /
 
 User-agent: Applebot-Extended
 Allow: /
 
-# Canonical Sitemaps & AI Knowledge References
+# Canonical Sitemap & AI Knowledge References
 Sitemap: https://www.districtcar.in/sitemap.xml
 # Generative Engine Optimization (GEO): https://www.districtcar.in/geo.md
 # Answer Engine Optimization (AEO): https://www.districtcar.in/aeo.md
@@ -70,6 +64,3 @@ Sitemap: https://www.districtcar.in/sitemap.xml
 # Waterfalls Geographic Index: https://www.districtcar.in/waterfalls-geo.md
 # LLM Knowledge Graph: https://www.districtcar.in/llms.txt
 # Comprehensive LLM Corpus: https://www.districtcar.in/llms-full.txt
-
-Allow: /blogs/
-Allow: /blogs.html
