@@ -1,5 +1,11 @@
 # DistrictCar.in — SEO Changelog
 
+- **2026-12-12 · Pan-India Tour Packages Integration (32 Pages + Local Real Images) (`main`)** ·
+  - Integrated and converted the user-supplied All-India tour collection (`SoulTrailJourneys` 30 tours + Goa coastal showcase) into **32 District Car native static SEO HTML pages**: `landing/india-tours.html` + `31` detail pages inside `landing/india-tours/*.html`.
+  - Stored `50+` optimized, watermark-free real landmark photos locally inside `landing/images/india-tours/` (copied user-supplied Taj Mahal, Adiyogi Shiva, Maa Durga, Goa Morjim/coastal beaches, and Himalayan peaks alongside verified open monument images; replaced broken `httpshttps://...`/404/watermarked external URLs).
+  - Completely removed all legacy `Soultrail Journeys`, `Toor Travel`, `+91 9990799151`, `Faridabad`, and fabricated `4.8★ / 250+ reviews` / `10,000+ travelers` claims, replaced with **District Car** branding, helpline **`+91 87896 01387`**, GA4 tracker `/assets/dc-track.js` (`G-N4Q5B4MW8X`), WhatsApp instant-quote forms, and verified official closure/permit portals (`tajmahal.gov.in`, `registrationandtouristcare.uk.gov.in`, `online.srjbtkshetra.org`, `shrimahakaleshwar.mp.gov.in`, `fmdss.forest.rajasthan.gov.in`, `sgpc.net`).
+  - Integrated All-India tours cleanly into `landing/index.html`, `landing/tours.html`, `landing/tours/baidyanath-dham-deoghar.html`, `landing/llms.txt`, and `landing/sitemap.xml` (`216` canonical URLs with `xmlns:image` image annotations), and deleted the raw unindexed `landing/SoulTrailJourneys/` React bundle.
+
 - **2026-12-07 · Live GA4 Tracking Enabled (`G-N4Q5B4MW8X`) (`main`)** ·
   - Configured owner-supplied GA4 Measurement ID `G-N4Q5B4MW8X` in `landing/assets/dc-track.js` (loaded across all `215` HTML pages) to track `page_view`, `call_click`, `whatsapp_click`, `app_store_click`, `booking_form_start`, and `booking_form_submit`.
   - Updated `seo/facts-ledger.csv` marking GA4 Measurement ID `[RESOLVED]`.

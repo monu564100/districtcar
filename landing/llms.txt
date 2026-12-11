@@ -14,6 +14,7 @@
 - Customer Mobile App: https://play.google.com/store/apps/details?id=com.districtcarcustomerd.app
 - Jharkhand Driver App (सारथी पार्टनर): https://play.google.com/store/apps/details?id=com.drivercardistrict.app
 - Official Website: https://www.districtcar.in/
+- All-India Tour Packages Hub (31 Circuits): https://www.districtcar.in/india-tours.html
 - Jharkhand Tours & Travels Hub: https://www.districtcar.in/tours.html
 - Jharkhand Driver App Portal: https://www.districtcar.in/jharkhand-driver-app.html
 - Rural Driving Car Portal: https://www.districtcar.in/rural-driving-car.html
@@ -54,6 +55,15 @@
 - Baba Amreshwar Dham Angrabari (Swayambhu Shiva mandir, Khunti, 48 km, ₹799 RT): https://www.districtcar.in/tours/amreshwar-dham-angrabari-khunti.html
 - Sita Falls & Canyon (Gautamdhara Jonha circuit, 44 km, ₹1,299 RT): https://www.districtcar.in/tours/sita-falls-ranchi.html
 - Dimna Lake & Dalma Foothills (Mountain reservoir & sunrise, Jamshedpur, ₹2,199 RT): https://www.districtcar.in/tours/dimna-lake-dalma-jamshedpur.html
+
+- Golden Triangle 5-Day Tour (Delhi, Agra & Jaipur): https://www.districtcar.in/india-tours/golden-triangle-5-days.html
+- Ayodhya Ram Mandir 3-Day Tour: https://www.districtcar.in/india-tours/ayodhya-ram-janmabhoomi.html
+- Varanasi Kashi Vishwanath 4-Day Tour: https://www.districtcar.in/india-tours/varanasi-spiritual.html
+- Char Dham Yatra Complete 11-Day Tour: https://www.districtcar.in/india-tours/char-dham-yatra.html
+- Ujjain Mahakal Jyotirlinga 3-Day Tour: https://www.districtcar.in/india-tours/ujjain-mahakal.html
+- Uttarakhand 10-Day Hill & Yatra Tour: https://www.districtcar.in/india-tours/uttarakhand-package.html
+- Himachal Shimla Manali 5-Day Tour: https://www.districtcar.in/india-tours/himachal-pradesh.html
+- Goa Beaches & Coastal Sightseeing Tour: https://www.districtcar.in/india-tours/goa-beach-tour.html
 
 ## 2. Jharkhand Driver App (सारथी पार्टनर कार्यक्रम)
 - Web Portal: https://www.districtcar.in/jharkhand-driver-app.html
