@@ -1,5 +1,11 @@
 # DistrictCar.in — SEO Changelog
 
+- **2026-12-12 · 32 All-India Tour Pages `/keyword-research` & High-Intent CTR Optimization (`main`)** ·
+  - Executed `semrush` `keyword-research` discovery audit (recording `0` available Semrush API units cleanly without fabricating Search Volumes/KD%, falling back to live Google India SERP + GSC strategy and verified highway distance audits across all `32` `/india-tours*` URLs).
+  - Updated all `32` titles (strict `<= 60` chars, zero duplicates), meta descriptions, and `<h1>` headers with active buyer commercial intent (`Cab`, `Taxi`, `Same Day`, `ex-Delhi`, `ex-Chandigarh`, `Kathgodam`, `Haridwar`, airport pickup modifiers) and crisp non-cannibalizing boundaries across same-day, 2-day, 3D–8D Golden Triangle, 12 pilgrimage, Himalayan, and Goa loops.
+  - Added verified Route Distance, Highway & Drive-Time matrices, 3-tier Fleet Comparison tables (AC Sedan / Ertiga-Innova SUV / Tempo Traveller), Airport/Rail Pickup & Jharkhand Ranchi (`IXR`) arrival boxes, expanded `FAQPage` accordions (`5–6` FAQs per page), and internal cluster quick-jump links on `landing/india-tours.html`, `landing/tours.html`, and `landing/index.html`.
+  - Documented full 32-page keyword map in `landing/seo/keyword-map.csv`, `landing/seo/india-tours-keyword-research.md`, and `landing/seo/facts-ledger.csv`.
+
 - **2026-12-12 · Pan-India Tour Packages Integration (32 Pages + Local Real Images) (`main`)** ·
   - Integrated and converted the user-supplied All-India tour collection (`SoulTrailJourneys` 30 tours + Goa coastal showcase) into **32 District Car native static SEO HTML pages**: `landing/india-tours.html` + `31` detail pages inside `landing/india-tours/*.html`.
   - Stored `50+` optimized, watermark-free real landmark photos locally inside `landing/images/india-tours/` (copied user-supplied Taj Mahal, Adiyogi Shiva, Maa Durga, Goa Morjim/coastal beaches, and Himalayan peaks alongside verified open monument images; replaced broken `httpshttps://...`/404/watermarked external URLs).
