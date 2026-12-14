@@ -4,11 +4,14 @@ Allow: /*.md
 Allow: /geo.md
 Allow: /aeo.md
 Allow: /districts-geo.md
+Allow: /creators-geo.md
 Allow: /waterfalls-geo.md
 Allow: /llms.txt
 Allow: /llms-full.txt
 Allow: /tours.md
 Allow: /ai-travel-guide.md
+Allow: /creators/
+Allow: /jharkhand-local-creators.html
 Allow: /blog/
 Allow: /blogs/
 Allow: /services/
