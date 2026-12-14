@@ -1,6 +1,5 @@
 {
   "cleanUrls": false,
-  "trailingSlash": false,
   "redirects": [
     {
       "source": "/:path*",
@@ -44,8 +43,13 @@
       "permanent": true
     },
     {
+      "source": "/blog/blogs.html",
+      "destination": "/blogs/",
+      "permanent": true
+    },
+    {
       "source": "/blogs.html",
-      "destination": "/blog/",
+      "destination": "/blogs/",
       "permanent": true
     },
     {
@@ -56,6 +60,121 @@
     {
       "source": "/blogs/index.html",
       "destination": "/blogs/",
+      "permanent": true
+    },
+    {
+      "source": "/districts.html",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/betla-national-park-safari-guide.html",
+      "destination": "/blog/betla-national-park-safari-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/garhwa-ranka-wild-bear-attack-villagers-injured.html",
+      "destination": "/news-local/garhwa-ranka-wild-bear-attack-villagers-injured.html",
+      "permanent": true
+    },
+    {
+      "source": "/khunti-ranchi-nh20-ashakiran-dangerous-potholes-accident-alert.html",
+      "destination": "/news-local/khunti-ranchi-nh20-ashakiran-dangerous-potholes-accident-alert.html",
+      "permanent": true
+    },
+    {
+      "source": "/simdega-hockey-grassroots-village-talent-tournament.html",
+      "destination": "/news-local/simdega-hockey-grassroots-village-talent-tournament.html",
+      "permanent": true
+    },
+    {
+      "source": "/gumla-palkot-crime-parivar-vivad-tangi-hatya.html",
+      "destination": "/news-local/gumla-palkot-crime-parivar-vivad-tangi-hatya.html",
+      "permanent": true
+    },
+    {
+      "source": "/bokaro-chandankiyari-rural-electricity-voltage-protest.html",
+      "destination": "/news-local/bokaro-chandankiyari-rural-electricity-voltage-protest.html",
+      "permanent": true
+    },
+    {
+      "source": "/gumla-kamdara-plfi-zonal-commander-arrest-action.html",
+      "destination": "/news-local/gumla-kamdara-plfi-zonal-commander-arrest-action.html",
+      "permanent": true
+    },
+    {
+      "source": "/hazaribagh-konar-canal-breach-farmers-crop-damage.html",
+      "destination": "/news-local/hazaribagh-konar-canal-breach-farmers-crop-damage.html",
+      "permanent": true
+    },
+    {
+      "source": "/palamu-chhatarpur-illegal-sand-mafia-police-clash.html",
+      "destination": "/news-local/palamu-chhatarpur-illegal-sand-mafia-police-clash.html",
+      "permanent": true
+    },
+    {
+      "source": "/simdega-kersai-gramin-shramdan-road-nirman.html",
+      "destination": "/news-local/simdega-kersai-gramin-shramdan-road-nirman.html",
+      "permanent": true
+    },
+    {
+      "source": "/dhanbad-topchanchi-lake-illegal-encroachment-drive.html",
+      "destination": "/news-local/dhanbad-topchanchi-lake-illegal-encroachment-drive.html",
+      "permanent": true
+    },
+    {
+      "source": "/khunti-father-benedict-barla-attack-bandh-alert.html",
+      "destination": "/news-local/khunti-father-benedict-barla-attack-bandh-alert.html",
+      "permanent": true
+    },
+    {
+      "source": "/ramgarh-kuju-rohit-prajapati-murder-mystery-solved.html",
+      "destination": "/news-local/ramgarh-kuju-rohit-prajapati-murder-mystery-solved.html",
+      "permanent": true
+    },
+    {
+      "source": "/deoghar-jasidih-cyber-fraud-rural-crackdown.html",
+      "destination": "/news-local/deoghar-jasidih-cyber-fraud-rural-crackdown.html",
+      "permanent": true
+    },
+    {
+      "source": "/dumka-maluti-terracotta-temples-heritage-restoration.html",
+      "destination": "/news-local/dumka-maluti-terracotta-temples-heritage-restoration.html",
+      "permanent": true
+    },
+    {
+      "source": "/pakur-maheshpur-fake-medicine-factory-busted.html",
+      "destination": "/news-local/pakur-maheshpur-fake-medicine-factory-busted.html",
+      "permanent": true
+    },
+    {
+      "source": "/west-singhbhum-bandgaon-ghat-landslide-traffic-advisory.html",
+      "destination": "/news-local/west-singhbhum-bandgaon-ghat-landslide-traffic-advisory.html",
+      "permanent": true
+    },
+    {
+      "source": "/ranchi-rural-obc-reservation-march-ranchi-khunti-gumla.html",
+      "destination": "/news-local/ranchi-rural-obc-reservation-march-ranchi-khunti-gumla.html",
+      "permanent": true
+    },
+    {
+      "source": "/west-singhbhum-saranda-wild-elephant-herd-alert.html",
+      "destination": "/news-local/west-singhbhum-saranda-wild-elephant-herd-alert.html",
+      "permanent": true
+    },
+    {
+      "source": "/chatra-tamasin-fall-eco-tourism-development-plan.html",
+      "destination": "/news-local/chatra-tamasin-fall-eco-tourism-development-plan.html",
+      "permanent": true
+    },
+    {
+      "source": "/giridih-parasnath-madhuban-illegal-alcohol-raid.html",
+      "destination": "/news-local/giridih-parasnath-madhuban-illegal-alcohol-raid.html",
+      "permanent": true
+    },
+    {
+      "source": "/khunti-remix-fall-water-safety-ban-alert.html",
+      "destination": "/news-local/khunti-remix-fall-water-safety-ban-alert.html",
       "permanent": true
     },
     {
