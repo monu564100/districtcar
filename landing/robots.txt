@@ -12,6 +12,9 @@ Allow: /tours.md
 Allow: /ai-travel-guide.md
 Allow: /creators/
 Allow: /jharkhand-local-creators.html
+Allow: /tech/
+Allow: /jharkhand-web-developer.html
+Allow: /tech-geo.md
 Allow: /blog/
 Allow: /blogs/
 Allow: /services/
