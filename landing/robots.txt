@@ -18,7 +18,6 @@ Allow: /tech-geo.md
 Allow: /locations/
 Allow: /locations-geo.md
 Allow: /blog/
-Allow: /blogs/
 Allow: /services/
 Allow: /services.html
 Allow: /tours.html

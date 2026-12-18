@@ -480,9 +480,9 @@ Length: as long as needed and never padded. Typically 900–1,800 words for dest
 | `/blog/patratu-valley-day-tour-guide.html` | 689 | 9 | 1.31% | 8.27 |
 | `/blog/shikharji-parasnath-hill-giridih-pilgrimage-guide.html` | 651 | 1 | 0.15% | 10.84 |
 | `/blog/hidden-locations-and-secret-spots-in-jharkhand.html` | 647 | 8 | 1.24% | 6.59 |
-| `/blogs/patratu-valley-ranchi-scenic-ghat-road-boating-guide.html` | 643 | 3 | 0.47% | 7.90 |
+| `/blog/patratu-valley-ranchi-scenic-ghat-road-boating-guide.html` | 643 | 3 | 0.47% | 7.90 |
 | `/blog/gumla-district-travel-guide-hidden-gems.html` | 533 | 0 | 0% | 8.71 |
-| `/blogs/pahari-mandir-ranchi-hill-shiva-temple-views-guide.html` | 348 | 0 | 0% | 9.01 |
+| `/blog/pahari-mandir-ranchi-hill-shiva-temple-views-guide.html` | 348 | 0 | 0% | 9.01 |
 | `/blog/hazaribagh-national-park-canary-hill-guide.html` | 345 | 0 | 0% | 10.23 |
 | Home (www + non-www + http) | 265 | 40 | 15.1% | 5.3 |
 

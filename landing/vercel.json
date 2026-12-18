@@ -2,6 +2,17 @@
   "cleanUrls": false,
   "redirects": [
     {
+      "source": "/blogs/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "districtcar.in"
+        }
+      ],
+      "destination": "https://www.districtcar.in/blog/:path*",
+      "statusCode": 301
+    },
+    {
       "source": "/:path*",
       "has": [
         {
@@ -10,257 +21,277 @@
         }
       ],
       "destination": "https://www.districtcar.in/:path*",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/customer",
       "destination": "https://play.google.com/store/apps/details?id=com.districtcarcustomerd.app",
-      "permanent": false
+      "statusCode": 302
     },
     {
       "source": "/customer/",
       "destination": "https://play.google.com/store/apps/details?id=com.districtcarcustomerd.app",
-      "permanent": false
+      "statusCode": 302
     },
     {
       "source": "/customer.html",
       "destination": "https://play.google.com/store/apps/details?id=com.districtcarcustomerd.app",
-      "permanent": false
+      "statusCode": 302
     },
     {
       "source": "/customer/index.html",
       "destination": "https://play.google.com/store/apps/details?id=com.districtcarcustomerd.app",
-      "permanent": false
+      "statusCode": 302
     },
     {
       "source": "/blog",
       "destination": "/blog/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/index.html",
       "destination": "/blog/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/blogs.html",
-      "destination": "/blogs/",
-      "permanent": true
-    },
-    {
-      "source": "/blogs.html",
-      "destination": "/blogs/",
-      "permanent": true
-    },
-    {
-      "source": "/blogs",
-      "destination": "/blogs/",
-      "permanent": true
-    },
-    {
-      "source": "/blogs/index.html",
-      "destination": "/blogs/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/locations",
       "destination": "/locations/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/locations/index.html",
       "destination": "/locations/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/districts.html",
       "destination": "/services.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/betla-national-park-safari-guide.html",
       "destination": "/blog/betla-national-park-safari-guide.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/garhwa-ranka-wild-bear-attack-villagers-injured.html",
       "destination": "/news-local/garhwa-ranka-wild-bear-attack-villagers-injured.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/khunti-ranchi-nh20-ashakiran-dangerous-potholes-accident-alert.html",
       "destination": "/news-local/khunti-ranchi-nh20-ashakiran-dangerous-potholes-accident-alert.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/simdega-hockey-grassroots-village-talent-tournament.html",
       "destination": "/news-local/simdega-hockey-grassroots-village-talent-tournament.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/gumla-palkot-crime-parivar-vivad-tangi-hatya.html",
       "destination": "/news-local/gumla-palkot-crime-parivar-vivad-tangi-hatya.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/bokaro-chandankiyari-rural-electricity-voltage-protest.html",
       "destination": "/news-local/bokaro-chandankiyari-rural-electricity-voltage-protest.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/gumla-kamdara-plfi-zonal-commander-arrest-action.html",
       "destination": "/news-local/gumla-kamdara-plfi-zonal-commander-arrest-action.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/hazaribagh-konar-canal-breach-farmers-crop-damage.html",
       "destination": "/news-local/hazaribagh-konar-canal-breach-farmers-crop-damage.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/palamu-chhatarpur-illegal-sand-mafia-police-clash.html",
       "destination": "/news-local/palamu-chhatarpur-illegal-sand-mafia-police-clash.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/simdega-kersai-gramin-shramdan-road-nirman.html",
       "destination": "/news-local/simdega-kersai-gramin-shramdan-road-nirman.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/dhanbad-topchanchi-lake-illegal-encroachment-drive.html",
       "destination": "/news-local/dhanbad-topchanchi-lake-illegal-encroachment-drive.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/khunti-father-benedict-barla-attack-bandh-alert.html",
       "destination": "/news-local/khunti-father-benedict-barla-attack-bandh-alert.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/ramgarh-kuju-rohit-prajapati-murder-mystery-solved.html",
       "destination": "/news-local/ramgarh-kuju-rohit-prajapati-murder-mystery-solved.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/deoghar-jasidih-cyber-fraud-rural-crackdown.html",
       "destination": "/news-local/deoghar-jasidih-cyber-fraud-rural-crackdown.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/dumka-maluti-terracotta-temples-heritage-restoration.html",
       "destination": "/news-local/dumka-maluti-terracotta-temples-heritage-restoration.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/pakur-maheshpur-fake-medicine-factory-busted.html",
       "destination": "/news-local/pakur-maheshpur-fake-medicine-factory-busted.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/west-singhbhum-bandgaon-ghat-landslide-traffic-advisory.html",
       "destination": "/news-local/west-singhbhum-bandgaon-ghat-landslide-traffic-advisory.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/ranchi-rural-obc-reservation-march-ranchi-khunti-gumla.html",
       "destination": "/news-local/ranchi-rural-obc-reservation-march-ranchi-khunti-gumla.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/west-singhbhum-saranda-wild-elephant-herd-alert.html",
       "destination": "/news-local/west-singhbhum-saranda-wild-elephant-herd-alert.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/chatra-tamasin-fall-eco-tourism-development-plan.html",
       "destination": "/news-local/chatra-tamasin-fall-eco-tourism-development-plan.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/giridih-parasnath-madhuban-illegal-alcohol-raid.html",
       "destination": "/news-local/giridih-parasnath-madhuban-illegal-alcohol-raid.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/khunti-remix-fall-water-safety-ban-alert.html",
       "destination": "/news-local/khunti-remix-fall-water-safety-ban-alert.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/services",
       "destination": "/services.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/services/",
       "destination": "/services.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/services/index.html",
       "destination": "/services.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tours",
       "destination": "/tours.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tours/",
       "destination": "/tours.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/tours/index.html",
       "destination": "/tours.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/news-local",
       "destination": "/news-local/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/news-local/index.html",
       "destination": "/news-local/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/news-local.html",
       "destination": "/news-local/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/privacy-policy",
       "destination": "/privacy-policy.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/privacy-policy/",
       "destination": "/privacy-policy.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/privacy-policy/index.html",
       "destination": "/privacy-policy.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/delete-account",
       "destination": "/delete-account.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/delete-account/",
       "destination": "/delete-account.html",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/delete-account/index.html",
       "destination": "/delete-account.html",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/ranchi-to-panchghagh-falls-distance-route-taxi-fare.html",
+      "destination": "/blog/panchghagh-falls-khunti-travel-guide.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/ranchi-to-panchghagh-falls-distance-route-taxi-fare.html",
+      "destination": "/blog/panchghagh-falls-khunti-travel-guide.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/index.html",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs.html",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/blogs.html",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blogs/:path*",
+      "destination": "/blog/:path*",
+      "statusCode": 301
     }
   ],
   "headers": [
