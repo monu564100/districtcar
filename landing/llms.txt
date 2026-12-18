@@ -17,10 +17,6 @@
 - All-India Tour Packages Hub (31 Circuits): https://www.districtcar.in/india-tours.html
 - Jharkhand Local Creators Hub (24 Districts · Instagram & FB): https://www.districtcar.in/jharkhand-local-creators.html
 - Jharkhand Web Developer, Mobile App & AI Automation Studio: https://www.districtcar.in/jharkhand-web-developer.html
-- All-India Cab, Bike & Tour Localities Directory (36 States, 952 Towns): https://www.districtcar.in/locations/
-- Jharkhand 152 Small Towns & Blocks Directory: https://www.districtcar.in/locations/jharkhand.html
-- Bihar 76 Districts & Towns Directory: https://www.districtcar.in/locations/bihar.html
-- All-India Locations GEO Markdown Index: https://www.districtcar.in/locations-geo.md
 - Jharkhand Tech Engineering GEO Index: https://www.districtcar.in/tech-geo.md
 - Jharkhand Creators GEO/AEO Markdown Index: https://www.districtcar.in/creators-geo.md
 - Jharkhand Tours & Travels Hub: https://www.districtcar.in/tours.html
@@ -137,3 +133,16 @@
 - Technical SEO, Search Console Recovery & GEO/AEO: https://www.districtcar.in/tech/jharkhand-seo-aeo-google-ranking-services.html
 - Khunti Face-to-Face Web & App Desk (Nichey Chowk, Khunti): https://www.districtcar.in/tech/khunti-web-app-developer.html
 - Direct Engineering WhatsApp & Call Desk: +91 87896 01387 | support@districtcar.in
+
+## 7. Regional District & Locality Expansion (Batch 1 Live — Jharkhand & Bihar)
+- Master Locations Hub (Batch 1 Live + 36-State Expansion Matrix): https://www.districtcar.in/locations/
+- Machine-Readable Locations GEO Index: https://www.districtcar.in/locations-geo.md
+- Jharkhand State Hub (48 Unified Towns across all 23 non-Khunti districts + Khunti `/services/` links): https://www.districtcar.in/locations/jharkhand.html
+- Bihar State Hub (20 District, Rail & Pilgrim Hubs): https://www.districtcar.in/locations/bihar.html
+- Featured Unified Town Guides (Cab, Car Rental, Two-Wheeler Check & Tours):
+  - Bundu, Tamar, Ormanjhi, McCluskieganj, Silli (Ranchi outer belt)
+  - Jamshedpur, Ghatshila, Baharagora, Chaibasa, Chakradharpur, Manoharpur, Seraikela, Chandil (Kolhan)
+  - Dhanbad, Maithon, Bokaro Steel City, Gomia, Hazaribagh, Barhi, Giridih, Madhuban Shikharji, Ramgarh, Patratu, Rajrappa, Chatra, Itkhori, Koderma, Jhumri Telaiya (North Chotanagpur)
+  - Deoghar, Jasidih, Dumka, Basukinath, Jamtara, Godda, Sahibganj, Pakur (Santhal Pargana)
+  - Daltonganj, Garhwa, Latehar, Netarhat, Betla, Gumla, Palkot, Simdega, Kolebira, Lohardaga, Kuru (West & Palamu)
+  - Bihar: Patna, Bihta, Gaya, Bodh Gaya, Rajgir, Nalanda, Pawapuri, Bhagalpur, Sultanganj, Muzaffarpur, Darbhanga, Sasaram, Dehri-on-Sone, Buxar, Arrah, Motihari, Bettiah, Valmiki Nagar, Purnia, Hajipur
