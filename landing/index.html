@@ -520,7 +520,6 @@
       gap: 2px;
     }
 
-    .nav-more-item:hover .nav-more-menu,
     .nav-more-item.open .nav-more-menu {
       display: flex;
     }
@@ -2169,15 +2168,15 @@
         </a>
 
         <ul class="nav-links">
-          <li><a href="services.html" style="color:#0D47A1; font-weight:800;"><i class="fa-solid fa-car"></i> Cabs &amp; Rental</a></li>
+          <li><a href="services.html" style="color:#0D47A1; font-weight:800;"><i class="fa-solid fa-car"></i> Cabs</a></li>
           <li><a href="locations/" style="color:#0D47A1; font-weight:800;"><i class="fa-solid fa-map-location-dot"></i> Locations (68+)</a></li>
-          <li><a href="tours.html" style="color:#059669; font-weight:800;"><i class="fa-solid fa-mountain-sun"></i> Jharkhand Tours</a></li>
+          <li><a href="tours.html" style="color:#059669; font-weight:800;"><i class="fa-solid fa-mountain-sun"></i> JH Tours</a></li>
           <li><a href="india-tours.html" style="color:#B45309; font-weight:800;"><i class="fa-solid fa-earth-asia"></i> India Tours</a></li>
           <li><a href="news-local/" style="color:#DC2626; font-weight:800;"><i class="fa-solid fa-tower-broadcast"></i> लोकल न्यूज़</a></li>
-          <li><a href="#pricing">Fare Calculator</a></li>
-          <li class="nav-more-item">
-            <button type="button" class="nav-more-btn" onclick="this.parentElement.classList.toggle('open')" aria-label="More District Car pages">More <i class="fa-solid fa-chevron-down" style="font-size:10px;"></i></button>
+          <li class="nav-more-item" id="navMoreItem">
+            <button type="button" class="nav-more-btn" onclick="event.stopPropagation(); document.getElementById('navMoreItem').classList.toggle('open')" aria-label="More District Car pages">More <i class="fa-solid fa-chevron-down" style="font-size:10px;"></i></button>
             <div class="nav-more-menu">
+              <a href="#pricing"><i class="fa-solid fa-calculator"></i> Fare Calculator</a>
               <a href="jharkhand-local-creators.html" style="color:#7C3AED;"><i class="fa-brands fa-instagram"></i> Local Creators (24)</a>
               <a href="jharkhand-web-developer.html" style="color:#0284C7;"><i class="fa-solid fa-code"></i> Web, App &amp; AI Studio</a>
               <a href="jharkhand-driver-app.html" style="color:#1D4ED8;"><i class="fa-solid fa-id-card"></i> Driver App</a>
@@ -2197,7 +2196,7 @@
           </a>
           <a href="https://wa.me/918789601387?text=Hi%20District%20Car%2C%20I%20want%20to%20book%20a%20cab" target="_blank" rel="noopener noreferrer" class="btn-header-download" id="topWhatsAppBtn" style="background:#15803D;" aria-label="Book Ride on WhatsApp">
             <i class="fa-brands fa-whatsapp"></i>
-            <span>Book on WhatsApp</span>
+            <span>WhatsApp</span>
           </a>
           <button class="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="Toggle navigation">
             <i class="fa-solid fa-bars"></i>
@@ -3370,6 +3369,11 @@
       el.href = 'https://wa.me/918789601387?text=' + encodeURIComponent(msg);
       return true;
     }
+
+    document.addEventListener('click', (e) => {
+      const m = document.getElementById('navMoreItem');
+      if (m && !m.contains(e.target)) m.classList.remove('open');
+    });
 
     window.addEventListener('DOMContentLoaded', () => {
       calculateFare();
