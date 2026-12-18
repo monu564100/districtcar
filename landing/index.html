@@ -420,6 +420,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 14px;
       height: 68px;
     }
 
@@ -428,6 +429,8 @@
       align-items: center;
       gap: 10px;
       text-decoration: none;
+      flex-shrink: 0;
+      white-space: nowrap;
     }
 
     .brand-logo-img {
@@ -457,15 +460,27 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 22px;
+      gap: 14px;
       list-style: none;
+      margin: 0;
+      padding: 0;
+      white-space: nowrap;
+    }
+
+    .nav-links li {
+      position: relative;
+      flex-shrink: 0;
     }
 
     .nav-links a {
       text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
+      font-size: 12.5px;
+      font-weight: 700;
       color: var(--text-main);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
       transition: var(--transition);
     }
 
@@ -473,16 +488,67 @@
       color: var(--primary-accent);
     }
 
+    .nav-more-btn {
+      background: #F1F5F9;
+      border: 1px solid var(--border-color);
+      color: var(--dark-navy);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      white-space: nowrap;
+    }
+
+    .nav-more-menu {
+      display: none;
+      position: absolute;
+      top: calc(100% + 8px);
+      right: 0;
+      min-width: 225px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      box-shadow: 0 12px 30px rgba(10, 25, 47, 0.14);
+      padding: 8px;
+      z-index: 1200;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .nav-more-item:hover .nav-more-menu,
+    .nav-more-item.open .nav-more-menu {
+      display: flex;
+    }
+
+    .nav-more-menu a {
+      padding: 7px 10px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      color: var(--dark-navy);
+      display: flex;
+      width: 100%;
+    }
+
+    .nav-more-menu a:hover {
+      background: #F1F5F9;
+    }
+
     .nav-actions {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
+      flex-shrink: 0;
     }
 
     .btn-header-call {
       background: #E8F5E9;
       color: #15803D !important;
-      padding: 8px 14px;
+      padding: 8px 13px;
       border-radius: 50px;
       font-size: 12px;
       font-weight: 700;
@@ -490,6 +556,8 @@
       align-items: center;
       gap: 6px;
       text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
       border: 1px solid #C8E6C9;
       transition: var(--transition);
     }
@@ -497,13 +565,15 @@
     .btn-header-download {
       background: linear-gradient(135deg, var(--primary) 0%, var(--primary-accent) 100%);
       color: #FFFFFF !important;
-      padding: 8px 16px;
+      padding: 8px 14px;
       border-radius: 50px;
       font-size: 12px;
       font-weight: 700;
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      white-space: nowrap;
+      flex-shrink: 0;
       box-shadow: 0 4px 12px var(--primary-glow);
       text-decoration: none;
       transition: var(--transition);
@@ -1769,6 +1839,17 @@
       }
     }
 
+    @media (max-width: 1100px) {
+      .nav-links {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+
     @media (max-width: 768px) {
       html, body {
         overflow-x: hidden;
@@ -2088,21 +2169,25 @@
         </a>
 
         <ul class="nav-links">
-          <li><a href="services.html" style="color:#0D47A1; font-weight:800;"><i class="fa-solid fa-car"></i> गाड़ी बुकिंग & रेंटल</a></li>
-          <li><a href="tours.html" style="color:#059669; font-weight:800;"><i class="fa-solid fa-mountain-sun"></i> Jharkhand Tours</a></li>
+          <li><a href="services.html" style="color:#0D47A1; font-weight:800;"><i class="fa-solid fa-car"></i> Cabs &amp; Rental</a></li>
           <li><a href="locations/" style="color:#0D47A1; font-weight:800;"><i class="fa-solid fa-map-location-dot"></i> Locations (68+)</a></li>
-          <li><a href="india-tours.html" style="color:#B45309; font-weight:800;"><i class="fa-solid fa-earth-asia"></i> India Tours (31)</a></li>
-          <li><a href="jharkhand-local-creators.html" style="color:#7C3AED; font-weight:800;"><i class="fa-brands fa-instagram"></i> Local Creators (24)</a></li>
-          <li><a href="jharkhand-web-developer.html" style="color:#0284C7; font-weight:800;"><i class="fa-solid fa-code"></i> Web, App &amp; AI Studio</a></li>
+          <li><a href="tours.html" style="color:#059669; font-weight:800;"><i class="fa-solid fa-mountain-sun"></i> Jharkhand Tours</a></li>
+          <li><a href="india-tours.html" style="color:#B45309; font-weight:800;"><i class="fa-solid fa-earth-asia"></i> India Tours</a></li>
           <li><a href="news-local/" style="color:#DC2626; font-weight:800;"><i class="fa-solid fa-tower-broadcast"></i> लोकल न्यूज़</a></li>
-          <li><a href="jharkhand-driver-app.html" style="color:#1D4ED8; font-weight:800;"><i class="fa-solid fa-id-card"></i> Driver App</a></li>
-          <li><a href="rural-driving-car.html" style="font-weight:700;"><i class="fa-solid fa-car-side"></i> Rural Driving Car</a></li>
-          <li><a href="/blog/" style="font-weight:700;"><i class="fa-solid fa-newspaper"></i> Blogs</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#pricing">Pricing Algorithm</a></li>
-          <li><a href="#districts">24 Districts</a></li>
-          <li><a href="#safety">Safety & SOS</a></li>
-          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#pricing">Fare Calculator</a></li>
+          <li class="nav-more-item">
+            <button type="button" class="nav-more-btn" onclick="this.parentElement.classList.toggle('open')" aria-label="More District Car pages">More <i class="fa-solid fa-chevron-down" style="font-size:10px;"></i></button>
+            <div class="nav-more-menu">
+              <a href="jharkhand-local-creators.html" style="color:#7C3AED;"><i class="fa-brands fa-instagram"></i> Local Creators (24)</a>
+              <a href="jharkhand-web-developer.html" style="color:#0284C7;"><i class="fa-solid fa-code"></i> Web, App &amp; AI Studio</a>
+              <a href="jharkhand-driver-app.html" style="color:#1D4ED8;"><i class="fa-solid fa-id-card"></i> Driver App</a>
+              <a href="rural-driving-car.html"><i class="fa-solid fa-car-side"></i> Rural Driving Car</a>
+              <a href="/blog/"><i class="fa-solid fa-newspaper"></i> Travel Blogs</a>
+              <a href="#districts"><i class="fa-solid fa-map"></i> 24 Districts</a>
+              <a href="#safety"><i class="fa-solid fa-shield-halved"></i> Safety &amp; SOS</a>
+              <a href="#faq"><i class="fa-solid fa-circle-question"></i> FAQ</a>
+            </div>
+          </li>
         </ul>
 
         <div class="nav-actions">
