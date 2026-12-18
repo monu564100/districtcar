@@ -1,5 +1,10 @@
 # DistrictCar.in — SEO Changelog
 
+- **2026-12-19 · Real Jharkhand & Bihar Place Photos & Tour Galleries Across All 68 Batch 1 Location Pages (`main`)** ·
+  - Downloaded **64 verified real Jharkhand & Bihar monument, waterfall, wildlife, and heritage photographs** into `landing/assets/places/` (zero external watermarked URLs or generic car placeholders).
+  - Upgraded all **68 Batch 1 town pages** (`48` Jharkhand + `20` Bihar) and `3` hubs (`/locations/`, `/locations/jharkhand.html`, `/locations/bihar.html`) with an illustrated **"Important Tour Locations & Tourist Places"** 4-card photo gallery (`272` local cards with distances, visiting windows, local tips & direct WhatsApp booking buttons), **Recommended Sightseeing Itineraries** table, **Available Fleet & Two-Wheeler Options** table, dynamic `og:image`, and `ItemList` (`TouristAttraction`) schema.
+  - Expanded depth from `756–884` words to **`1,067–1,215` words/page (avg `1,122`)** while improving uniqueness to **`67.13%` min / `84.62%` avg** across all `2,278` pairs (`templated_count: 0`, `page_checks.py`: `0` findings across `71` files) and injected **`324` `<image:image>` sitemap entries** into `landing/sitemap.xml` (`320` canonical URLs, `356` total `<image:image>` tags).
+
 - **2026-12-18 · Full Google Search Console Non-Indexed URLs Repair & Adware Purge (`main`)** ·
   - Audited `sc-domain:districtcar.in` Page Indexing (`164` Not indexed across `8` reasons in All known; `39` in All submitted):
     - **Fixed critical unparseable HTML closing tags (`<\/style>`, `<\/head>`, `<\/body>`, `<\/html>`) in `19` `/blogs/*.html` guides** that caused crawlers and `page_checks.py` to see `0` words and `missing-h1`, restoring `854–997` parsed words/page.
