@@ -3,38 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
-  <!-- Monetag Verification & Ad Network Tag -->
-  <meta name="monetag" content="96c9266c796ec372a0bcddee0fa8c2b8">
-  <!-- Monetag Active Ad Tag for Blogs & News (Zone 301190) -->
-  <script src="https://quge5.com/88/tag.min.js" data-zone="301190" async data-cfasync="false"></script>
-  <!-- Monetag Push Notifications Only (No Click Redirects / No Popunders) -->
-  <script>
-    (function(d,z,s){
-      s.src='https://5gvci.com/act/files/tag.min.js?z=' + z;
-      try {
-        (d.body || d.documentElement).appendChild(s);
-      } catch(e) {}
-    })(document, 12110380, document.createElement('script'));
-  </script>
-  <script>
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', function() {
-        navigator.serviceWorker.register('/sw.js').catch(function(e) {});
-      });
-    }
-  </script>
-  <script>
-    // Prevent third-party link hijacking & popunder redirects on legitimate user clicks
-    document.addEventListener('click', function(e) {
-      var link = e.target.closest('a, button, input');
-      if (link && (link.tagName === 'A' || link.tagName === 'BUTTON')) {
-        e.stopPropagation();
-      }
-    }, true);
-  </script>
   <title>झारखंड लोकल ग्रामीण न्यूज़ | ग्राउंड रिपोर्टिंग व ताज़ा</title>
   <meta name="title" content="झारखंड लोकल ग्रामीण न्यूज़ | ग्राउंड रिपोर्टिंग व ताज़ा">
-  <meta name="description" content="झारखंड के सभी 24 जिलों के सुदूर ग्रामीण क्षेत्रों की सबसे सटीक, निष्पक्ष और जमीनी खबरें। खूंटी, गुमला, लातेहार, सिमडेगा, सारंडा, लोहरदगा, चाईबासा, रामगढ़ से लाइव ग्राउंड रिपोर्ट।">
+  <meta name="description" content="झारखंड के सभी 24 जिलों के सुदूर ग्रामीण क्षेत्रों की सबसे सटीक, निष्पक्ष और जमीनी खबरें। खूंटी, गुमला, लातेहार, सिमडेगा, सारंडा, लोहरदगा, चाईबासा, रामगढ़.">
   <meta name="keywords" content="झारखंड ग्रामीण न्यूज़, झारखंड लोकल समाचार, jharkhand rural news, khunti news, gumla news, simdega news, latehar news, district car news desk, jharkhand crime travel news">
   <link rel="canonical" href="https://www.districtcar.in/news-local/">
   <!-- Geo & Local Regional SEO -->
@@ -66,108 +37,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&family=Tiro+Devanagari+Hindi:ital@0;1&family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "होम",
-            "item": "https://www.districtcar.in/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "लोकल ग्रामीण न्यूज़",
-            "item": "https://www.districtcar.in/news-local/"
-          }
-        ]
-      },
-      {
-        "@type": "CollectionPage",
-        "name": "झारखंड लोकल ग्रामीण न्यूज़ पोर्टल",
-        "description": "झारखंड के सभी ग्रामीण अंचलों की लाइव ब्रेकिंग और ग्राउंड रिपोर्ट।",
-        "url": "https://www.districtcar.in/news-local/",
-        "publisher": {
-          "@type": "Organization",
-          "name": "District Car",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.districtcar.in/assets/app_logo.jpg"
-          }
-        }
-      }
-    ]
-  }
-  </script>
-
-  <style>
-    * { box-sizing: border-box; }
-    body { font-family: 'Poppins', 'Tiro Devanagari Hindi', sans-serif; background: #F8FAFC; color: #1E293B; margin: 0; line-height: 1.7; }
-    .container { max-width: 1200px; margin: 0 auto; padding: 0 18px; }
-    
-    .news-strip { background: #991B1B; color: #FFFFFF; padding: 10px 16px; font-size: 13.5px; font-weight: 700; display: flex; align-items: center; justify-content: space-between; overflow: hidden; }
-    .ticker-label { background: #FEF08A; color: #991B1B; padding: 2px 10px; border-radius: 4px; font-size: 11px; font-weight: 900; text-transform: uppercase; margin-right: 12px; flex-shrink: 0; }
-    .ticker-text { white-space: nowrap; animation: ticker 28s linear infinite; display: inline-block; }
-    @keyframes ticker { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
-
-    header { background: #FFFFFF; border-bottom: 2px solid #E2E8F0; padding: 14px 0; position: sticky; top: 0; z-index: 100; box-shadow: 0 4px 12px rgba(0,0,0,0.03); }
-    .nav-flex { display: flex; justify-content: space-between; align-items: center; }
-    
-    .hero-banner { background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%); color: #FFFFFF; border-radius: 20px; padding: 36px 32px; margin: 28px 0; position: relative; overflow: hidden; border: 1px solid #334155; }
-    .hero-tag { background: #DC2626; color: #FFFFFF; font-size: 11px; font-weight: 900; padding: 4px 12px; border-radius: 50px; text-transform: uppercase; letter-spacing: 0.5px; display: inline-block; margin-bottom: 12px; }
-    .hero-banner h1 { font-size: 32px; font-weight: 900; line-height: 1.3; color: #FFFFFF; margin: 0 0 14px; font-family: 'Tiro Devanagari Hindi', 'Poppins', serif; }
-    .hero-banner h1 a { color: #FFFFFF; text-decoration: none; }
-    .hero-banner h1 a:hover { color: #FCA5A5; }
-    .hero-desc { font-size: 16px; color: #CBD5E1; max-width: 820px; margin-bottom: 20px; }
-    
-    .filters-wrap { display: flex; gap: 8px; overflow-x: auto; padding: 12px 0 24px; scrollbar-width: thin; }
-    .filter-btn { background: #FFFFFF; border: 1px solid #CBD5E1; color: #475569; padding: 8px 18px; border-radius: 50px; font-size: 13.5px; font-weight: 700; cursor: pointer; white-space: nowrap; transition: all 0.2s; }
-    .filter-btn:hover, .filter-btn.active { background: #059669; color: #FFFFFF; border-color: #059669; }
-
-    .search-box { width: 100%; max-width: 420px; padding: 12px 18px; border-radius: 50px; border: 1px solid #CBD5E1; font-size: 14px; outline: none; margin-bottom: 20px; font-family: inherit; }
-    .search-box:focus { border-color: #059669; box-shadow: 0 0 0 3px rgba(5,150,105,0.15); }
-
-    .news-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 24px; margin-bottom: 60px; }
-    .news-card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; transition: all 0.25s ease; box-shadow: 0 4px 10px rgba(0,0,0,0.02); }
-    .news-card:hover { transform: translateY(-4px); box-shadow: 0 12px 24px rgba(0,0,0,0.08); border-color: #059669; }
-    .card-badge { font-size: 11px; font-weight: 800; color: #DC2626; text-transform: uppercase; margin-bottom: 8px; letter-spacing: 0.5px; }
-    .card-title { font-size: 18px; font-weight: 800; line-height: 1.4; color: #0F172A; margin: 0 0 10px; font-family: 'Tiro Devanagari Hindi', 'Poppins', serif; }
-    .card-title a { color: inherit; text-decoration: none; }
-    .card-title a:hover { color: #059669; }
-    .card-snippet { font-size: 14px; color: #475569; margin: 0 0 16px; flex-grow: 1; }
-    .card-meta { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #F1F5F9; padding-top: 12px; font-size: 12.5px; color: #64748B; }
-    .read-more { color: #059669; font-weight: 800; text-decoration: none; }
-    .read-more:hover { text-decoration: underline; }
-
-    .emergency-banner { background: linear-gradient(135deg, #064E3B 0%, #0F172A 100%); color: #FFFFFF; border-radius: 20px; padding: 32px; margin: 40px 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px; }
-    
-    footer { background: #0F172A; color: #94A3B8; padding: 50px 0 30px; font-size: 13px; }
-    
-    @media (max-width: 768px) {
-      .hero-banner h1 { font-size: 22px; }
-      .hero-banner { padding: 24px 20px; }
-      .news-grid { grid-template-columns: 1fr; }
-    }
-  </style>
-  <script>
-    // Protect District Car navigation from ad click hijacking
-    ['click', 'mousedown', 'pointerdown'].forEach(function(evt) {
-      document.addEventListener(evt, function(e) {
-        var el = e.target.closest('a, button, input');
-        if (el) {
-          var href = el.getAttribute('href') || '';
-          if (href.startsWith('/') || href.startsWith('.') || href.startsWith('#') || href.startsWith('tel:') || href.includes('districtcar.in') || href.includes('play.google.com')) {
-            e.stopPropagation();
-          }
-        }
-      }, true);
-    });
-  </script>
   <script defer src="/assets/dc-track.js"></script>
 </head>
 <body>

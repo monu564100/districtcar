@@ -1,5 +1,11 @@
 # DistrictCar.in — SEO Changelog
 
+- **2026-12-18 · Full Google Search Console Non-Indexed URLs Repair & Adware Purge (`main`)** ·
+  - Audited `sc-domain:districtcar.in` Page Indexing (`164` Not indexed across `8` reasons in All known; `39` in All submitted):
+    - **Fixed critical unparseable HTML closing tags (`<\/style>`, `<\/head>`, `<\/body>`, `<\/html>`) in `19` `/blogs/*.html` guides** that caused crawlers and `page_checks.py` to see `0` words and `missing-h1`, restoring `854–997` parsed words/page.
+    - **Purged ALL remaining Monetag (`quge5.com`, `5gvci.com`) & malicious `/sw.js` (`importScripts('https://5gvci.com/...')`) scripts across `144` HTML files + replaced `landing/sw.js` with a self-unregistering cleanup worker**, stopping obfuscated adware `Not found (404)` probes (`sup.ve`, `uimzf`, `3nF/27yVr/...`, `m77q0q...bzs`).
+    - **Rewrote `10` truncated Hindi `<title>`s in `/news-local/*.html`**, trimmed `144` out-of-range meta descriptions (`120–158` chars), fixed `64` heading-level skips (`Explore` & FAQ cards), cleaned `8` `/customer` `302` footer links, fixed `news-local` JSON-LD `news-local.html -> news-local/`, fixed `privacy-policy.html` (`/favicon.png`, headings, `dc-track.js`, no Monetag), fixed `tours.html` duplicate `<h1>` + generic `Details`, added `aria-label` on `services.html` phone buttons, chunked `news-local/index.html` grid (`<= 24` cards), and cross-linked sparse `Crawled`/`Discovered` pages (`0` findings across all `42` audited URLs in `page_checks.py` and `final_verify.js`).
+
 - **2026-12-18 · Safe Progressive Batch 1 Regional Locations Rollout (`main` · 71 Pages)** ·
   - Audited `https://aaradhyatourtravel.com/sitemap.xml` (`2,648` URLs; `77.3%` shared 5-gram boilerplate -> only `22.7%` unique) and chose a spam-safe progressive Batch 1 expansion (**71 high-uniqueness pages**: `/locations/`, `/locations/jharkhand.html`, `/locations/bihar.html`, `48` Jharkhand non-Khunti towns across all remaining `23` districts + `20` Bihar rail/Buddhist/metro hubs, while cross-linking existing `/services/khunti-*` pages to avoid self-cannibalization).
   - Combined Cab Booking + Chauffeur Car Rental + Two-Wheeler Availability Check + Sightseeing Tours on each unified town URL (`756–884` words, avg `803` words; `61.52%` minimum / `86.14%` average pairwise 5-gram uniqueness across all `2,278` pairs).
