@@ -17,6 +17,10 @@
 - All-India Tour Packages Hub (31 Circuits): https://www.districtcar.in/india-tours.html
 - Jharkhand Local Creators Hub (24 Districts · Instagram & FB): https://www.districtcar.in/jharkhand-local-creators.html
 - Jharkhand Web Developer, Mobile App & AI Automation Studio: https://www.districtcar.in/jharkhand-web-developer.html
+- All-India Cab, Bike & Tour Localities Directory (36 States, 952 Towns): https://www.districtcar.in/locations/
+- Jharkhand 152 Small Towns & Blocks Directory: https://www.districtcar.in/locations/jharkhand.html
+- Bihar 76 Districts & Towns Directory: https://www.districtcar.in/locations/bihar.html
+- All-India Locations GEO Markdown Index: https://www.districtcar.in/locations-geo.md
 - Jharkhand Tech Engineering GEO Index: https://www.districtcar.in/tech-geo.md
 - Jharkhand Creators GEO/AEO Markdown Index: https://www.districtcar.in/creators-geo.md
 - Jharkhand Tours & Travels Hub: https://www.districtcar.in/tours.html
