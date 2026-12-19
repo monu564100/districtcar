@@ -459,6 +459,33 @@ footer a{color:#FDE68A;text-decoration:none}
       <a href="https://wa.me/919934079518?text=Namaste%20Hotel%20Pari%20Mansion%2C%20please%20share%20room%20availability%20in%20Mohania." target="_blank" rel="noopener" class="btn btn-wa" style="justify-content:center;">WhatsApp Book</a>
     </div>
   </div>
-  {BOOKING_FORM_JS}
+
+<script>
+(function(){
+  var f=document.getElementById('pariBookForm');
+  if(!f)return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var desk=document.getElementById('pb-desk').value;
+    var typ=document.getElementById('pb-type').value;
+    var dt=document.getElementById('pb-date').value||'Flexible';
+    var n=document.getElementById('pb-guests').value.trim()||'2';
+    var food=document.getElementById('pb-food').value;
+    var cab=document.getElementById('pb-cab').value;
+    var nm=document.getElementById('pb-name').value.trim()||'Guest';
+    var ctx=f.getAttribute('data-ctx')||'Hotel Pari Mansion Mohania';
+    var msg='Namaste Hotel Pari Mansion!%0AEnquiry from: '+encodeURIComponent(ctx)+
+      '%0AGuest Name: '+encodeURIComponent(nm)+
+      '%0ABooking Type: '+encodeURIComponent(typ)+
+      '%0ACheck-in / Event Date: '+encodeURIComponent(dt)+
+      '%0AGuests Count: '+encodeURIComponent(n)+
+      '%0ACatering / Meals: '+encodeURIComponent(food)+
+      '%0AStation / Cab Transfer: '+encodeURIComponent(cab)+
+      '%0APlease share best tariff & availability.';
+    window.open('https://wa.me/'+desk+'?text='+msg,'_blank','noopener');
+  });
+})();
+</script>
+
 </body>
 </html>
