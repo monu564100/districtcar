@@ -17,6 +17,7 @@ Allow: /jharkhand-web-developer.html
 Allow: /tech-geo.md
 Allow: /locations/
 Allow: /locations-geo.md
+Allow: /hotels/
 Allow: /blog/
 Allow: /services/
 Allow: /services.html

@@ -64,6 +64,16 @@
       "statusCode": 301
     },
     {
+      "source": "/hotels",
+      "destination": "/hotels/",
+      "statusCode": 301
+    },
+    {
+      "source": "/hotels/index.html",
+      "destination": "/hotels/",
+      "statusCode": 301
+    },
+    {
       "source": "/districts.html",
       "destination": "/services.html",
       "statusCode": 301
