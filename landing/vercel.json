@@ -74,6 +74,16 @@
       "statusCode": 301
     },
     {
+      "source": "/khunti",
+      "destination": "/khunti/",
+      "statusCode": 301
+    },
+    {
+      "source": "/khunti/index.html",
+      "destination": "/khunti/",
+      "statusCode": 301
+    },
+    {
       "source": "/districts.html",
       "destination": "/services.html",
       "statusCode": 301
