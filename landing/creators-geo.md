@@ -1,11 +1,11 @@
 # Jharkhand Local Creators & Instagram / Facebook Influencers Index (24 Districts · GEO / AEO)
 
-Last verified: 14 Dec 2026
+Last verified: 22 Dec 2026
 Canonical Hub: https://www.districtcar.in/jharkhand-local-creators.html
-Outreach & Shoot Cab Desk: +91 87896 01387 (District Car Mobility Pvt Ltd, Nichey Chowk, Khunti 835210)
+Direct Creator Booking: Visit each creator's public Instagram (@handle -> https://www.instagram.com/<handle>/) or Facebook Page listed below to DM and book directly (zero middleman phone desk).
 
 ## Disclosure
-District Car compiles publicly indexed creator names, Instagram @handles, Facebook creator pages, and approximate directory snapshot tiers. We do not publish private personal phone numbers or claim exclusive agency management; we relay legitimate brand/mela inquiries and operate AC camera-crew transport across Jharkhand.
+District Car compiles publicly indexed creator names, Instagram @handles, Facebook creator pages, and approximate directory snapshot tiers. We do not publish private personal phone numbers or claim exclusive agency management; brands and event organizers should visit each creator's official Instagram profile or Facebook Page directly to send booking DMs.
 
 ## Statewide 24-District Directory
 ### Khunti (South Chotanagpur) — Khunti Town
